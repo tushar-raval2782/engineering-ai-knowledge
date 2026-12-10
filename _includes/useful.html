@@ -1,0 +1,15 @@
+{% capture yes_body %}
+Page: {{ page.url | absolute_url }}
+
+This page was useful.
+{% endcapture %}
+{% capture no_body %}
+Page: {{ page.url | absolute_url }}
+
+This page was not useful.
+{% endcapture %}
+<p class="useful">
+  Was this useful?
+  <a href="https://github.com/tushar-raval2782/engineering-ai-knowledge/issues/new?title={{ 'Useful: ' | append: page.title | uri_escape }}&body={{ yes_body | uri_escape }}">Yes</a>
+  <a href="https://github.com/tushar-raval2782/engineering-ai-knowledge/issues/new?title={{ 'Not useful: ' | append: page.title | uri_escape }}&body={{ no_body | uri_escape }}">No</a>
+</p>
