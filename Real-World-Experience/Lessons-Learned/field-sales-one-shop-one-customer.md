@@ -14,7 +14,7 @@ level: intermediate
 summary: "A village tag, a weekday, and a walk order put the order, the phone call, and the past orders on one customer."
 ---
 
-# One Shop, One Customer on the Village Route
+![A salesperson on a village lane, phone open to the route, beside a shop and a loaded three-wheeler](../../assets/images/field-sales/route-0.jpeg)
 
 > A shop is one customer. The route is the list of those customers for today's villages, in the order of the walk. A name typed at the counter is only a label, and for a while it was how one shop became many customers.
 
