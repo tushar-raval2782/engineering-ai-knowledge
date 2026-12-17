@@ -11,7 +11,6 @@ This is a long-term engineering portfolio. I study a topic, try it in code when 
 | **Article index** | [INDEX.md](INDEX.md) — one page per category |
 | **Article template** | [templates/article-template.md](templates/article-template.md) |
 | **How to write an article** | [templates/README.md](templates/README.md) |
-| **LinkedIn workflow** | [publishing/linkedin/README.md](publishing/linkedin/README.md) |
 
 ## Six knowledge areas
 
@@ -54,12 +53,10 @@ engineering-ai-knowledge/
 │   ├── Odoo-Architecture/
 │   ├── ORM/
 │   └── Custom-Development/
-├── Projects/
-│   ├── Field-Sales-App/
-│   ├── AI-Assistant/
-│   └── Practical-Experiments/
-└── publishing/
-    └── linkedin/
+└── Projects/
+    ├── Field-Sales-App/
+    ├── AI-Assistant/
+    └── Practical-Experiments/
 ```
 
 ```mermaid
@@ -72,13 +69,12 @@ flowchart LR
   revise --> github
 ```
 
-One technical topic can produce three artifacts:
+One technical topic can produce two artifacts in this repository:
 
 1. A detailed GitHub article.
-2. A shorter LinkedIn post that points back to the article.
-3. A code example or mini-project when the idea needs to be run.
+2. A code example or mini-project when the idea needs to be run.
 
-Publishing target: three LinkedIn posts a week, each grounded in something already written or built in this repository.
+A shorter note can go to LinkedIn and link back to the article. The post itself is not stored in this repository.
 
 ## How every article is written
 
@@ -129,4 +125,4 @@ The same articles are published as a site at <https://tushar-raval2782.github.io
 
 ## Current status
 
-The first real write-up is a draft from the field sales app: [What a Field Sales Phone Has to Do That the ERP Does Not](Real-World-Experience/Lessons-Learned/field-sales-phone-and-the-erp.md). The follow-up draft is [One Shop, One Customer on the Village Route](Real-World-Experience/Lessons-Learned/field-sales-one-shop-one-customer.md). The two LinkedIn posts already published about that app, and the third draft, are under [publishing/linkedin](publishing/linkedin/README.md). The five AI articles are still planned.
+The first real write-up is a draft from the field sales app: [What a Field Sales Phone Has to Do That the ERP Does Not](Real-World-Experience/Lessons-Learned/field-sales-phone-and-the-erp.md). The follow-up draft is [One Shop, One Customer on the Village Route](Real-World-Experience/Lessons-Learned/field-sales-one-shop-one-customer.md). The five AI articles are still planned.
