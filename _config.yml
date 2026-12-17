@@ -22,7 +22,12 @@ relative_links:
 exclude:
   - README.md
   - AI
-  - Software-Engineering
+  - Software-Engineering/README.md
+  - Software-Engineering/Python
+  - Software-Engineering/PostgreSQL
+  - Software-Engineering/System-Design
+  - Software-Engineering/Best-Practices
+  - Software-Engineering/Backend-Development/README.md
   - Odoo-Development
   - Projects
   - templates
@@ -30,8 +35,6 @@ exclude:
   - Real-World-Experience/Debugging
   - Real-World-Experience/Performance
   - Real-World-Experience/Lessons-Learned/README.md
-  - publishing/linkedin/README.md
-  - publishing/linkedin/2026-12-12-field-sales-one-shop-one-customer.md
   - assets/README.md
   - assets/images/README.md
   - assets/images/field-sales/README.md

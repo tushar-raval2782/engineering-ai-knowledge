@@ -30,8 +30,7 @@ Set `content_category` to one of:
 
 1. Set `status` to `published` and update the `updated` date.
 2. Add the article to [INDEX.md](../INDEX.md) and to the folder README.
-3. Draft the LinkedIn post separately, using [publishing/linkedin/README.md](../publishing/linkedin/README.md).
-4. Check that the article contains no secrets, customer data, live shop details, or employer-confidential code.
-5. Confirm every image path points at a file in `assets/images/`.
+3. Check that the article contains no secrets, customer data, live shop details, or employer-confidential code.
+4. Confirm every image path points at a file in `assets/images/`.
 
 Leave `status: draft` until those steps are done.

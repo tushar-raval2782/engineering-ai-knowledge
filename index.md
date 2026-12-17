@@ -22,3 +22,7 @@ A topic starts as study. When I can explain it, it becomes an article in this re
 | Email | [tushar.raval2782@gmail.com](mailto:tushar.raval2782@gmail.com) |
 
 The menu above opens each category. The field sales drafts are [the phone and the ERP](Real-World-Experience/Lessons-Learned/field-sales-phone-and-the-erp.md) and [one shop, one customer](Real-World-Experience/Lessons-Learned/field-sales-one-shop-one-customer.md).
+
+## Latest guide
+
+[Meta WhatsApp Cloud API: Complete App Setup](Software-Engineering/Backend-Development/meta-whatsapp-cloud-api-setup.md) explains the complete Meta-side workflow for business assets, credentials, templates, billing, and webhooks.

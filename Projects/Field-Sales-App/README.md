@@ -10,9 +10,9 @@ The Flutter project is kept outside this hub. Code, release builds, and connecti
 | --- | --- |
 | Technical article (draft) | [What a Field Sales Phone Has to Do That the ERP Does Not](../../Real-World-Experience/Lessons-Learned/field-sales-phone-and-the-erp.md) |
 | Technical article (draft), one shop | [One Shop, One Customer on the Village Route](../../Real-World-Experience/Lessons-Learned/field-sales-one-shop-one-customer.md) |
-| LinkedIn post, build loop | [Evenings after work](../../publishing/linkedin/field-sales-evenings-build-loop.md) |
-| LinkedIn post, three months in use | [Home, Cart, and Orders](../../publishing/linkedin/field-sales-three-months-in.md) |
-| LinkedIn draft, 12 Dec 2026 | [One shop, one customer](../../publishing/linkedin/2026-12-12-field-sales-one-shop-one-customer.md) |
+| Related external setup | [Meta WhatsApp Cloud API: Complete App Setup](../../Software-Engineering/Backend-Development/meta-whatsapp-cloud-api-setup.md) |
+| LinkedIn post, build loop | [Evenings after work](https://lnkd.in/p/dKjjC6KG) |
+| LinkedIn post, three months in use | [Home, Cart, and Orders](https://lnkd.in/p/dEC235vN) |
 
 ## What the app is responsible for
 
