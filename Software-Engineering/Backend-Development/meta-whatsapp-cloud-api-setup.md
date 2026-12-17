@@ -16,6 +16,8 @@ summary: "A practical, end-to-end checklist for creating a Meta business app, co
 
 ## Introduction
 
+![Meta WhatsApp setup, from the business app and account through the phone number, approved templates, webhook, and the backend](../../assets/images/whatsapp-meta/whatsapp-meta.png)
+
 I integrated WhatsApp messaging with Odoo for my field-sales workflow, but the Meta setup is a separate system with its own lifecycle. Before Odoo—or any backend—can send or receive a message, the Meta side needs a business app, WhatsApp Business Account, phone-number identity, access token, approved templates, billing, and webhook subscription.
 
 This workflow is difficult the first time because those settings are spread across the Meta App Dashboard, Business Settings, and WhatsApp Manager. Similar names also refer to different values: the display phone number is not the Phone Number ID, and the webhook verify token is not the API access token.
