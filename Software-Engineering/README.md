@@ -16,7 +16,7 @@ Portfolio area: **Real-World Software Engineering**. Concept explainers in these
 
 ## Articles
 
-No articles yet.
+- [Meta WhatsApp Cloud API: Complete App Setup](Backend-Development/meta-whatsapp-cloud-api-setup.md) — a backend-neutral setup guide based on a real Odoo integration
 
 ## Related
 

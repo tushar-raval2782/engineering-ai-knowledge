@@ -28,8 +28,8 @@ This note is the design. The app repository is not copied here. At the time of w
 
 Two LinkedIn posts already describe this work in short form:
 
-- [Evenings, the build loop, and the village route](../../publishing/linkedin/field-sales-evenings-build-loop.md)
-- [Three months in: Home, Cart, and Orders](../../publishing/linkedin/field-sales-three-months-in.md)
+- [Evenings, the build loop, and the village route](https://lnkd.in/p/dKjjC6KG)
+- [Three months in: Home, Cart, and Orders](https://lnkd.in/p/dEC235vN)
 
 Why one physical shop had been saved under many names, and how the Routes tab keeps the next order on one customer, is [One shop, one customer on the village route](field-sales-one-shop-one-customer.md).
 
@@ -120,5 +120,5 @@ AI is part of how I build this in the evenings. It is not part of the salesperso
 - [Odoo 19 developer documentation](https://www.odoo.com/documentation/19.0/developer.html) — module and ORM model I build the server methods against
 - [Odoo External API](https://www.odoo.com/documentation/19.0/developer/reference/external_api.html) — how the phone calls Odoo to sync an order
 - [Flutter documentation](https://docs.flutter.dev/) — app UI and local persistence
-- Public notes already posted: [build loop](../../publishing/linkedin/field-sales-evenings-build-loop.md), [three months in use](../../publishing/linkedin/field-sales-three-months-in.md)
+- Public notes already posted: [build loop](https://lnkd.in/p/dKjjC6KG), [three months in use](https://lnkd.in/p/dEC235vN)
 - [One shop, one customer on the village route](field-sales-one-shop-one-customer.md) — contact tags, weekday, and sequence
