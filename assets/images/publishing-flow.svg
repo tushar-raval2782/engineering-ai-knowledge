@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="120" viewBox="0 0 880 120" role="img" aria-labelledby="title desc">
+  <title id="title">Publishing flow</title>
+  <desc id="desc">Study, then a GitHub article, then this website, then a LinkedIn post.</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; font-size: 16px; fill: #1f2328; }
+    rect { fill: #f6f8fa; stroke: #d0d7de; }
+  </style>
+  <rect x="8" y="36" width="150" height="48" rx="8"/>
+  <text x="83" y="65" text-anchor="middle">Study</text>
+  <rect x="198" y="36" width="190" height="48" rx="8"/>
+  <text x="293" y="65" text-anchor="middle">GitHub article</text>
+  <rect x="428" y="36" width="170" height="48" rx="8"/>
+  <text x="513" y="65" text-anchor="middle">This website</text>
+  <rect x="638" y="36" width="220" height="48" rx="8"/>
+  <text x="748" y="65" text-anchor="middle">LinkedIn post</text>
+  <path d="M158 60 H198 M388 60 H428 M598 60 H638" stroke="#656d76" stroke-width="2" fill="none"/>
+</svg>

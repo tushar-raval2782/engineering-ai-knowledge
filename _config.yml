@@ -1,0 +1,42 @@
+title: Engineering & AI Knowledge Hub
+description: >-
+  A practical knowledge hub documenting my journey through AI, software
+  engineering, Python, system design, and real-world development experiences.
+url: https://tushar-raval2782.github.io
+baseurl: /engineering-ai-knowledge
+theme: minima
+markdown: kramdown
+header_pages:
+  - INDEX.md
+  - categories/real-world-software-engineering.md
+  - categories/ai-learning-journal.md
+  - categories/engineering-concepts.md
+  - categories/ai-in-practical-development.md
+  - categories/developer-growth.md
+  - categories/tools.md
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - README.md
+  - AI
+  - Software-Engineering
+  - Odoo-Development
+  - Projects
+  - templates
+  - Real-World-Experience/README.md
+  - Real-World-Experience/Debugging
+  - Real-World-Experience/Performance
+  - Real-World-Experience/Lessons-Learned/README.md
+  - publishing/linkedin/README.md
+  - publishing/linkedin/2026-12-12-field-sales-one-shop-one-customer.md
+  - assets/README.md
+  - assets/images/README.md
+  - assets/images/field-sales/README.md
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
