@@ -57,6 +57,8 @@ You need:
 5. A public privacy-policy URL.
 6. Access to complete business verification if Meta requires it for your use case or scale.
 
+A smaller business often has a server that is only for internal use, and no domain name yet. Meta still has to reach the webhook from the public internet, so a private address is not enough. Create a free hostname at [DuckDNS](https://www.duckdns.org/), point it at that server, and serve the webhook over HTTPS with a valid certificate. Use the same hostname for the privacy policy. Meta asks for a public page, and `https://<domain>/privacy` is the usual address to enter in the app settings.
+
 Do not use the temporary token from **WhatsApp → API Setup** as a production credential. It is intended for short-lived testing.
 
 ## 2. Create the Meta app
@@ -189,7 +191,7 @@ Use the API access token as the Bearer token. The webhook verify token cannot au
 
 ## 8. Complete production settings
 
-In **App settings → Basic**, complete the required fields, including the privacy-policy URL, category, and app icon if requested. Complete any access review, business verification, or other requirements shown for your app and intended recipients, then switch the app to **Live** when it is ready.
+In **App settings → Basic**, complete the required fields, including the privacy-policy URL (for example `https://<domain>/privacy`), category, and app icon if requested. Complete any access review, business verification, or other requirements shown for your app and intended recipients, then switch the app to **Live** when it is ready.
 
 Development mode limits who can interact with the app. Do not assume a successful test with an app administrator proves that unrelated customer numbers can use the production integration.
 
